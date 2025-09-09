@@ -1,0 +1,38 @@
+﻿h1 {
+	color: #ffff00;
+	font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+	font-size: 24pt;
+	text-align: center;
+}
+h2 {
+	color: #0000cc;
+	font-family: Arial;
+	font-size: 16pt;
+	text-align: right;
+}
+h3 {
+	color: #0000cc;
+	font-size: 12pt;
+	text-align: center;
+	font-family: Arial;
+}
+li {
+	color: #000000;
+	font-family: Arial;
+	font-size: 12pt;
+	text-align: left;
+	list-style-type: disc;
+}
+p {
+	color: #000000;
+	font-family: Arial;
+	font-size: 12pt;
+	text-align: left;
+}
+body {
+	background-color: #00ccff;
+}
+
+
+
+
